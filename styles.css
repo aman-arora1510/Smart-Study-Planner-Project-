@@ -1,0 +1,117 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e9ecef; 
+    color: #343a40;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.container { 
+    max-width: 900px;
+    width: 100%;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #007bff; 
+    margin-bottom: 25px;
+}
+
+#taskForm, #filter-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #f8f9fa; 
+}
+
+#taskForm input {
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    flex-grow: 1;
+}
+
+button {
+    padding: 8px 15px; 
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold; 
+    transition: background-color 0.2s; 
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.task-item {
+    background: #f4f4f9;
+    padding: 10px;
+    margin: 8px 0; 
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid transparent; 
+    transition: background-color 0.3s;
+}
+
+.task-item button {
+    padding: 5px 10px;
+    margin-left: 8px;
+    font-weight: normal;
+}
+
+.task-item button:nth-child(2) {
+    background-color: #28a745; 
+}
+.task-item button:nth-child(2):hover {
+    background-color: #1e7e34;
+}
+
+
+.task-item button:nth-child(3) {
+    background-color: #dc3545; 
+}
+.task-item button:nth-child(3):hover {
+    background-color: #c82333;
+}
+
+.task-item button:nth-child(4) {
+    background-color: #ffc107; 
+    color: #333;
+}
+.task-item button:nth-child(4):hover {
+    background-color: #e0a800;
+}
+
+.task-item input[type="text"],
+.task-item input[type="date"] {
+    padding: 8px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    flex-grow: 1; 
+    font-size: 1em;
+}
+
+.task-item button:nth-child(3) { 
+    background-color: #28a745; 
+    color: white;
+}
+
+.task-item button:nth-child(4) { 
+    background-color: #6c757d; 
+    color: white;
+}
